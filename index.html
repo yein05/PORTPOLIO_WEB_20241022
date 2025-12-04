@@ -55,17 +55,15 @@
                 <a href="#home" class="nav-item nav-link active">홈페이지</a>
                 <a href="#about" class="nav-item nav-link">내소개</a>
                 <a href="#skill" class="nav-item nav-link">기술경험</a>
-            
             </div>
 
-                <a href="/board_list" class="navbar-brand bg-secondary py-3 px-4 mx-3 d-none d-lg-block" target="_blank">
-            <h1 class="text-primary fw-bold m-0">게시판</h1>
-                </a>
+            <a href="board_list.html" class="navbar-brand bg-secondary py-3 px-4 mx-3 d-none d-lg-block" target="_blank">
+                <h1 class="text-primary fw-bold m-0">게시판</h1>
+            </a>
     
             <div class="navbar-nav me-auto py-0">
                 <a href="#project" class="nav-item nav-link">프로젝트</a>
                 <a href="#team" class="nav-item nav-link">팀원</a>
-                
                 <a href="#contact" class="nav-item nav-link">연락하기</a>
             </div>
         </div>
@@ -137,7 +135,8 @@
                     <p class="mb-3"><i class="far fa-check-circle text-primary me-3"></i>게임 기획/개발</p>
                     <p class="mb-3"><i class="far fa-check-circle text-primary me-3"></i>미디어콘텐츠 제작/기획</p>
                     <p class="mb-3"><i class="far fa-check-circle text-primary me-3"></i>IT 트렌드 기술 방향성 분석</p>
-                    <a class="btn btn-primary py-3 px-5 mt-3" href="/about_detailed" target="_blank">상세 소개</a>
+                    <!-- 수정: 절대경로 → 상대경로 + .html -->
+                    <a class="btn btn-primary py-3 px-5 mt-3" href="about_detailed.html" target="_blank">상세 소개</a>
                 </div>
                 <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
                     <div class="row g-3 mb-4">
@@ -150,12 +149,10 @@
                     </div>
                     <div class="d-flex align-items-center mb-3">
                         <h5 class="border-end pe-3 me-3 mb-0">개인 슬로건</h5>
-                       
                     </div>
                     <p class="mb-4">"창의적 사고, 코드로 구현"</p>
                     <div class="d-flex align-items-center mb-3">
                         <h5 class="border-end pe-3 me-3 mb-0">개인 개발/학습 프로젝트</h5>
-                       
                     </div>
                     <p class="mb-0">C++/C#/유니티/파이썬/SPRING_BOOT</p>
                 </div>
@@ -258,7 +255,6 @@
                                     <p class="text-primary mb-1">2024.11- 2024.12</p>
                                     <h6 class="mb-0">Apex Software Inc</h6>
                                 </div>
-                                
                             </div>
                         </div>
                         <div id="tab-2" class="tab-pane fade show p-0">
@@ -397,42 +393,7 @@
                         </div>
                     </div>
                 </div>
-                <!-- <div class="col-lg-4 col-md-6 portfolio-item first">
-                    <div class="portfolio-img rounded overflow-hidden">
-                        <img class="img-fluid" src="img/project-3.jpg" alt="">
-                        <div class="portfolio-btn">
-                            <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href="img/project-3.jpg" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                            <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href=""><i class="fa fa-link"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 portfolio-item second">
-                    <div class="portfolio-img rounded overflow-hidden">
-                        <img class="img-fluid" src="img/project-4.jpg" alt="">
-                        <div class="portfolio-btn">
-                            <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href="img/project-4.jpg" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                            <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href=""><i class="fa fa-link"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 portfolio-item first">
-                    <div class="portfolio-img rounded overflow-hidden">
-                        <img class="img-fluid" src="img/project-5.jpg" alt="">
-                        <div class="portfolio-btn">
-                            <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href="img/project-5.jpg" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                            <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href=""><i class="fa fa-link"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 portfolio-item second">
-                    <div class="portfolio-img rounded overflow-hidden">
-                        <img class="img-fluid" src="img/project-6.jpg" alt="">
-                        <div class="portfolio-btn">
-                            <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href="img/project-6.jpg" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                            <a class="btn btn-lg-square btn-outline-secondary border-2 mx-1" href=""><i class="fa fa-link"></i></a>
-                        </div>
-                    </div>
-                </div> -->
+                <!-- 나머지 프로젝트는 주석 처리 -->
             </div>
         </div>
     </div>
@@ -559,7 +520,6 @@
 
 
     <!-- Contact Start -->
-  
     <div class="container-xxl pb-5" id="contact">
         <div class="container py-5">
             <div class="row g-5 mb-5 wow fadeInUp" data-wow-delay="0.1s">
@@ -590,8 +550,8 @@
                     </div>
                 </div>
                 <div class="col-lg-7 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-                    <!-- <p class="mb-4">  <a href="https://htmlcodex.com/contact-form">Download Now</a>.</p> -->
-                    <form action="/upload-email" method="post">
+                    <!-- GitHub Pages에서는 서버가 없으므로 데모용 처리 -->
+                    <form action="#" method="post" onsubmit="alert('포트폴리오 데모 페이지입니다. 실제 메일 전송은 동작하지 않습니다.'); return false;">
                         <div class="row g-3">
                             <div class="col-md-6">
                                 <div class="form-floating">
@@ -643,16 +603,14 @@
 
     <!-- Copyright Start -->
     <div class="container-fluid bg-dark text-white py-4">
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
-                        &copy; <a class="border-bottom text-secondary" href="#">Your Site Name</a>, All Right Reserved.
-                    </div>
-                    <div class="col-md-6 text-center text-md-end">
-                        <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
-                        Designed By <a class="border-bottom text-secondary" href="https://htmlcodex.com">HTML Codex</a>
-                        <br>Distributed By: <a class="border-bottom" href="https://themewagon.com" target="_blank">ThemeWagon</a>
-                    </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    &copy; <a class="border-bottom text-secondary" href="#">Your Site Name</a>, All Right Reserved.
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    Designed By <a class="border-bottom text-secondary" href="https://htmlcodex.com">HTML Codex</a>
+                    <br>Distributed By: <a class="border-bottom" href="https://themewagon.com" target="_blank">ThemeWagon</a>
                 </div>
             </div>
         </div>
@@ -679,5 +637,4 @@
     <!-- Template Javascript -->
     <script src="js/main.js"></script>
 </body>
-
 </html>
